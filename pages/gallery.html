@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Better Call Saul</title>
+  <link rel="icon" href="../images/favicon.ico" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    /* Gallery-specific overrides */
+    .gallery-item {
+      aspect-ratio: unset;
+      height: 260px;
+    }
+
+    .gallery-placeholder {
+      width: 100%;
+      height: 100%;
+      background: var(--mid);
+      border: 1px dashed rgba(245,197,24,0.25);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      color: rgba(245,197,24,0.35);
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    .gallery-placeholder .ph-icon {
+      font-size: 2rem;
+      display: block;
+      opacity: 0.4;
+    }
+
+    .gallery-placeholder code {
+      font-size: 0.7rem;
+      color: var(--gold);
+      opacity: 0.6;
+      font-family: monospace;
+      background: rgba(0,0,0,0.4);
+      padding: 0.2rem 0.5rem;
+      border-radius: 2px;
+    }
+
+    .gallery-section-title {
+      grid-column: 1 / -1;
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--gold);
+      padding: 1rem 0 0.25rem;
+      border-bottom: 1px solid rgba(245,197,24,0.15);
+      margin-bottom: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="../index.html">Better <span>Call</span> Saul</a>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="biography.html">Biography</a></li>
+      <li><a href="timeline.html">Timeline</a></li>
+      <li><a href="characters.html">Characters</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="legacy.html">Legacy</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-hero" data-title="GALLERY">
+    <div class="page-hero-inner">
+      <p class="section-label">Visual Archive</p>
+      <h1 class="section-title">Photo<br><em style="font-family:'Special Elite',cursive;color:var(--gold)">Gallery</em></h1>
+    </div>
+  </div>
+
+
+  <div class="gallery-grid" style="max-width:1100px;margin:0 auto;padding:0 2rem 4rem;">
+
+    <!-- ═══════════════════════════════════════════════════
+         IMAGE 1 — BCS.jpg
+         Saul Goodman billboard advertisement
+         Location in site: Gallery page, Hero section, Biography page
+    ════════════════════════════════════════════════════ -->
+    <div class="gallery-item">
+      <!-- UNCOMMENT BELOW after copying BCS.jpg → /images/BCS.jpg -->
+      <img src="../images/BCS.jpg" alt="Saul Goodman — In Legal Trouble? Better Call Saul! Advertisement">
+      <div class="gallery-placeholder">
+        <span class="ph-icon">📢</span>
+        <span>BCS.jpg</span>
+        <code>../images/BCS.jpg</code>
+        <span style="opacity:.5;font-size:.65rem;">Saul Goodman Billboard Ad</span>
+      </div>
+      <div class="gallery-caption">Saul Goodman — The Advertisement</div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════
+         IMAGE 2 — BCS1.jpg
+         Dark illustrated "Better Call Saul" fan poster
+         Location in site: Gallery, Biography page (Origins section)
+    ════════════════════════════════════════════════════ -->
+    <div class="gallery-item">
+      <!-- UNCOMMENT BELOW after copying BCS1.jpg → /images/BCS1.jpg -->
+      <img src="../images/BCS1.jpg" alt="Better Call Saul — Dark Illustrated Poster">
+      <div class="gallery-placeholder">
+        <span class="ph-icon">🎨</span>
+        <span>BCS1.jpg</span>
+        <code>../images/BCS1.jpg</code>
+        <span style="opacity:.5;font-size:.65rem;">Dark Illustrated Fan Poster</span>
+      </div>
+      <div class="gallery-caption">Better Call Saul — Illustrated</div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════
+         IMAGE 3 — BCS2.jpg
+         Jimmy pointing / double finger-guns in office hallway
+         Location in site: Gallery, Characters page header
+    ════════════════════════════════════════════════════ -->
+    <div class="gallery-item">
+      <!-- UNCOMMENT BELOW after copying BCS2.jpg → /images/BCS2.jpg -->
+      <img src="../images/BCS2.jpg" alt="Jimmy McGill — Double Finger Guns"> 
+      <div class="gallery-placeholder">
+        <span class="ph-icon">👆</span>
+        <span>BCS2.jpg</span>
+        <code>../images/BCS2.jpg</code>
+        <span style="opacity:.5;font-size:.65rem;">Jimmy McGill — Office Hallway</span>
+      </div>
+      <div class="gallery-caption">Jimmy McGill — The Charm Offensive</div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════
+         IMAGE 4 — BCS3.jpg
+         Police mugshot / lineup composite
+         Location in site: Gallery, Timeline page (Arrest section)
+    ════════════════════════════════════════════════════ -->
+    <div class="gallery-item">
+      <!-- UNCOMMENT BELOW after copying BCS3.jpg → /images/BCS3.jpg -->
+      <img src="../images/BCS3.jpg" alt="Saul Goodman — Police Lineup Mugshot">
+      <div class="gallery-placeholder">
+        <span class="ph-icon">📏</span>
+        <span>BCS3.jpg</span>
+        <code>../images/BCS3.jpg</code>
+        <span style="opacity:.5;font-size:.65rem;">Police Lineup / Mugshot</span>
+      </div>
+      <div class="gallery-caption">Saul Goodman — The Lineup</div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════
+         IMAGE 5 — BCS4.jpg
+         Fan-made collage / vintage tee graphic
+         Location in site: Gallery, Legacy page
+    ════════════════════════════════════════════════════ -->
+    <div class="gallery-item">
+      <!-- UNCOMMENT BELOW after copying BCS4.jpg → /images/BCS4.jpg -->
+      <img src="../images/BCS4.jpg" alt="Better Call Saul — Fan Art Collage">
+      <div class="gallery-placeholder">
+        <span class="ph-icon">🖼️</span>
+        <span>BCS4.jpg</span>
+        <code>../images/BCS4.jpg</code>
+        <span style="opacity:.5;font-size:.65rem;">Fan Collage / Vintage Graphic</span>
+      </div>
+      <div class="gallery-caption">Better Call Saul — Fan Art</div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════
+         IMAGE 6 — BCS5.jpg
+         Albuquerque Times "Saul Goodman Arrested?" newspaper
+         Location in site: Gallery, Biography page (Gene/Trial section)
+    ════════════════════════════════════════════════════ -->
+    <div class="gallery-item">
+      <!-- UNCOMMENT BELOW after copying BCS5.jpg → /images/BCS5.jpg -->
+      <img src="../images/BCS5.jpg" alt="Albuquerque Times — Saul Goodman Arrested?">
+      <div class="gallery-placeholder">
+        <span class="ph-icon">📰</span>
+        <span>BCS5.jpg</span>
+        <code>../images/BCS5.jpg</code>
+        <span style="opacity:.5;font-size:.65rem;">Albuquerque Times Newspaper</span>
+      </div>
+      <div class="gallery-caption">Albuquerque Times — "Arrested?"</div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════
+         IMAGE 7 — BCS6.jpg
+         Official season poster — red suit / black & white
+         Location in site: Gallery hero feature, Home page background
+    ════════════════════════════════════════════════════ -->
+    <div class="gallery-item" style="grid-column: span 1;">
+      <!-- UNCOMMENT BELOW after copying BCS6.jpg → /images/BCS6.jpg -->
+      <img src="../images/BCS6.jpg" alt="Better Call Saul — Official Season Poster">
+      <div class="gallery-placeholder">
+        <span class="ph-icon">🎬</span>
+        <span>BCS6.jpg</span>
+        <code>../images/BCS6.jpg</code>
+        <span style="opacity:.5;font-size:.65rem;">Official Season Poster (Red Suit)</span>
+      </div>
+      <div class="gallery-caption">Better Call Saul — Official Poster</div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p class="footer-logo">BetterCallSaul.com</p>
+    <p class="footer-tagline">Not Toll Free &nbsp;•&nbsp; Se Habla Español &nbsp;•&nbsp; (505) 503-4455</p>
+    <ul class="footer-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="biography.html">Biography</a></li>
+      <li><a href="timeline.html">Timeline</a></li>
+      <li><a href="characters.html">Characters</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="legacy.html">Legacy</a></li>
+    </ul>
+    <p class="footer-copy">Fan site. Better Call Saul © AMC Networks / Sony Pictures Television.</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
